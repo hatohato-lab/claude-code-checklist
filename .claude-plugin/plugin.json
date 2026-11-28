@@ -1,7 +1,7 @@
 {
   "name": "checklist",
-  "description": "作業を要素に分け、フォルダーごとに1枚のチェックリスト（HTML）と、行ごとの設計書で進めるスキルのプラグインです。",
-  "version": "1.0.0",
+  "description": "作業を要素に分け、フォルダーごとに1枚の作業リスト（HTML）と、行ごとの文書で進めるスキルのプラグインです。",
+  "version": "2.0.0",
   "author": {
     "name": "hatohato-lab"
   },
